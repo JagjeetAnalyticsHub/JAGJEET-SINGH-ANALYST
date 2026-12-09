@@ -101,8 +101,10 @@ Looking for opportunities to start my career in:
 
 ---
 
-\<p align="center">
-&#x20; \<i>Learning something new, building something useful, and improving every day. 🚀\</i>
-\</p>
+---
+
+### 🚀 A Little About My Journey
+
+*Turning data into insights, one project at a time.* 📊
 
 
